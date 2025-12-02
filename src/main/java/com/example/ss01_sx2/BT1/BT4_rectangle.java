@@ -12,7 +12,7 @@ public class BT4_rectangle {
         float height = sc.nextFloat();
 
         float area = width*height;
-        float perimeter = 2*width*height;
+        float perimeter = 2*(width+height);
 
         System.out.println("Area = "+area);
         System.out.println("Perimeter = "+perimeter);
